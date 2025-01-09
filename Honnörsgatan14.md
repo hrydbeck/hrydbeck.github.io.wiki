@@ -15,6 +15,8 @@ Boarea: 68 kvm
 ## Frågor
 ### Hur beräknas månadsavgift?
 #### Driftskostnader
+
+Dessa täcks väl av årsavgiften? 575*12= 6900
 #### Ränta på lån
 #### Amortering
 #### Inbetalning fond (fondering)
