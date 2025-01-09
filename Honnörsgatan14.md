@@ -8,7 +8,7 @@
 Energiklass
 B
 
-Ytgångspris: 2 495 000 kr
+Utgångspris: 2 495 000 kr
 
 ## Ekonomi
 
