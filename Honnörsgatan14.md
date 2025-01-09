@@ -1,8 +1,6 @@
 
 # Bakgrund Honnörsgatan 14
 
-[brftinnerbacksbrunn@gmail.com](mailto:brftinnerbacksbrunn@gmail.com)
-
 - [Hemnet annons](https://www.hemnet.se/bostad/lagenhet-3rum-sodra-ekkallan-linkopings-kommun-honnorsgatan-14-21278660?utm_source=ios_app&utm_medium=link&utm_campaign=tipsa&utm_content=iphone)
 
 - [Årsrapport](https://mspecsfiles2.blob.core.windows.net/0303/files/94901990-c8cc-11ef-9514-6753fa937e94.pdf)
@@ -69,7 +67,7 @@ Varmvatten: 150 kr/månad
 ```
 ## Bostadsrättsförening
 
-Brf Tinnerbäcks Brunn, Hittar ingen kontaktinformation
+Brf Tinnerbäcks Brunn, [brftinnerbacksbrunn@gmail.com](mailto:brftinnerbacksbrunn@gmail.com)
 
 ## Parkering
 
