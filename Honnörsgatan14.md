@@ -8,8 +8,6 @@
 Energiklass
 B
 
-Styrelseorförande Arben Pepi (inte skriven på adressen?) (Ända hittat kontaktmöjlighet möjligen via LinkedIn)
-
 ## Ekonomi
 
 ### Flerårsöversikt
