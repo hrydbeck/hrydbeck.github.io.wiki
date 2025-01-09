@@ -18,8 +18,16 @@ Boarea: 68 kvm
 
 Dessa täcks väl av årsavgiften? 575*12= 6900
 #### Ränta på lån
+
+Hmm?
+
 #### Amortering
+
+Hmm?
+
 #### Inbetalning fond (fondering)
+
+Hmm?
 
 ###  Årsavgiften är 12 gånger driftskostnaderna och inte kopplad till måndadsavgifterna, dvs en separat utgift (logiskt, not!?)? 
 
