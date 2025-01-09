@@ -63,6 +63,11 @@ Försäkring: 150 kr/månad
 Hushållsel: 275 kr/månad
 Varmvatten: 150 kr/månad
 ```
+
+#### Fjärrvärme
+Det står att värme ingår i årsavgiften och sen står det att varmvatten är 150 kr/mån.
+Jag tolkar det som att värmen då är 150/4419 ca 3% av månadsavgiften?
+
 ## Bostadsrättsförening
 
 Brf Tinnerbäcks Brunn, [brftinnerbacksbrunn@gmail.com](mailto:brftinnerbacksbrunn@gmail.com)
