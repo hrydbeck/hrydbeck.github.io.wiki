@@ -12,6 +12,8 @@ Utgångspris: 2 495 000 kr
 
 Boarea: 68 kvm
 
+## Frågor
+* Årsavgiften är väl inte detsamma som 12*månadsavgifte? Den är något separat summan av driftskostnaderna?
 ## Ekonomi
 
 ### Flerårsöversikt
