@@ -10,6 +10,8 @@ B
 
 Utgångspris: 2 495 000 kr
 
+68 kvm
+
 ## Ekonomi
 
 ### Flerårsöversikt
