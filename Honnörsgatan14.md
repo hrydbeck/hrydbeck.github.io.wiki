@@ -67,6 +67,8 @@ Varmvatten: 150 kr/månad
 
 Brf Tinnerbäcks Brunn, [brftinnerbacksbrunn@gmail.com](mailto:brftinnerbacksbrunn@gmail.com)
 
+52 bostadsrätter i ett flerfamiljshus.
+
 ## Parkering
 
 Parkeringsplatser kostar 450 kr. Dem har laddboxar och tillkommer rörligt pris på laddning. Kö
