@@ -14,7 +14,7 @@ Boarea: 68 kvm
 
 ## Frågor
 * Hur beräknas månadsavgift?
-* Årsavgiften är 12 gånger driftskostnaderna och inte kopplad till måndadsavgifterna, dvs en separat utgift? 
+* Årsavgiften är 12 gånger driftskostnaderna och inte kopplad till måndadsavgifterna (logiskt, not!?), dvs en separat utgift? 
 
 
 ## Ekonomi
