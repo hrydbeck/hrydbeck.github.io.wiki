@@ -15,6 +15,7 @@ Boarea: 68 kvm
 ## Frågor
 * Årsavgiften är väl inte detsamma som 12*månadsavgifte? Den är något separat summan av driftskostnaderna?
 ## Ekonomi
+* Hur beräknas månadsavgift?
 
 ### Flerårsöversikt
 
