@@ -60,10 +60,11 @@ Driftskostnad 575 kr/månad
 Personer i hushållet 3 st
 
 Driftkostnad fördelas på
+```
 Försäkring: 150 kr/månad
 Hushållsel: 275 kr/månad
 Varmvatten: 150 kr/månad
-
+```
 ## Bostadsrättsförening
 
 Brf Tinnerbäcks Brunn, Hittar ingen kontaktinformation
