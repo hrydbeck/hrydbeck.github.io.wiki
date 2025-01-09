@@ -13,8 +13,9 @@ Utgångspris: 2 495 000 kr
 Boarea: 68 kvm
 
 ## Frågor
-* Årsavgiften är väl inte detsamma som 12*månadsavgifte? Den är något separat summan av driftskostnaderna?
 * Hur beräknas månadsavgift?
+* Årsavgiften är 12 gånger driftskostnaderna och inte kopplad till måndadsavgifterna, dvs en separat utgift? 
+
 
 ## Ekonomi
 
